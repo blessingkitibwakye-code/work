@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width, 
+        initial-scale=1.0">
+        <title>Namilyango College</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial,sans-serif;
+                background: #f5f5f5;
+            }
+            /* NAVBAR*/
+            header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 40px;
+                background: white;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            }
+            header h2 {
+                margin: 0;
+                color: #1f4d2b;
+            }
+            nav a{
+                margin: 0 15px;
+                text-decoration: none;
+                color: #333;
+            }
+            .btn{
+                background: #1f4d2b;
+                color: white;
+                padding: 8px 15 px;
+                border-radius: 5px;
+            }
+            /*HERO*/
+            .hero{
+                text-align: center;
+                padding: 40px;
+            }
+            .hero h1{
+                color: #1f4d2b;
+                font-size:36px;
+            }
+            .hero p {
+                color: #666;
+            }
+            .hero img {
+                width: 90%;
+                border-radius: 10px;
+            }
+            /*GRID SECTION*/
+            .grid {
+                display: grid;
+                grid-template-columns: repeats(3, 1fr);
+                gap: 20px;
+                padding: 40px;
+            }
+            .card {
+                background: white;
+                border-radius: 10px;
+                overflow: hidden;
+                box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            }
+            .card img {
+                width: 100%;
+                height: 90px;
+                object-fit: cover;
+            }
+            .card p {
+                padding: 10px;
+                text-align: center;
+                font-size: 14px;
+            }
+            /*FILTER BUTTONS*/
+            .filters {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+            .filters button {
+                margin: 5px;
+                padding: 8px 12px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            .active {
+                background: #1f4d2b;
+                color: white;
+            }
+            /*FOOTER*/
+            footer {
+                background: white;
+                padding: 30px;
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                font-size: 14px;
+            }
+            footer div {
+                margin: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <!--NAVBAR-->
+        <header>
+            <h2>NAMILYANGO COLLEGE</h2>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Academics</a>
+                <a href="#">Gallery</a>
+                <a href="#">Contact</a>
+                <a href="#" class="btn">Apply Now</a>
+            </nav>
+        </header>
+        <!--HERO-->
+        <section class="hero">
+            <h1>A Legacy in Frames</h1>
+            <p>Exploring the historical campus, academic excellence and vibrant student life.</p>
+            <img src="C:\users\arini\Pictures\Camera Roll\namilyango.jpg"
+            alt="Campus Image">
+        </section>
+        <!--FILTER BUTTONS-->
+        <div class="filters">
+            <button class="active">All Photos</button>
+            <button>Academics</button>
+            <button>Sports</button>
+            <button>Campus Life</button>
+            <button>History</button>
+        </div>
+        <!--IMAGE GRID-->
+        <section class="grid">
+            <div class="card">
+                <img src="C:\users\arini\Pictures\Camera Roll\reading room.jpg">
+                <p>The Reading Room</p>
+            </div>
+            <div class="card">
+                <img src="">
+                <p>Class of 2023 Graduation</p>
+            </div>
+            <div class="card">
+                <img src="C:\users\arini\Pictures\Camera Roll\sports.jpg">
+                <p>Indoor Sports Complex</p>
+            </div>
+            <div class="card">
+                <img src="C:\users\arini\Pictures\Camera Roll\chapel.jpg">
+                <p>The College Chapel</p>
+            </div>
+            <div class="card">
+                <img src="">
+                <p>Pysics Seminar</p>
+            </div>
+            <div class="card">
+                <img src="C:\users\arini\Pictures\Camera Roll\hall.jpg">
+                <p>Residential Halls</p>
+            </div>
+        </section>
+        <!--Footer-->
+        <footer>
+            <div>
+                <strong>Namilyango College</strong>
+                <p>Education for excellence rooted in tradition.</p>
+            </div>
+            <div>
+                <strong>Resources</strong>
+                <p>Privacy Policy</p>
+                <p>Terms of Service</p>
+            </div>
+            <div>
+               <strong>Connect</strong>
+               <p>Alumni</p>
+               <p>Staff Portal</p>
+            </div>
+            <div>
+                <strong>Institutional</strong>
+                <p>Careers</p>
+                <p>Annual Report</p>
+            </div>   
+        </footer>
+    </body>
+</html>
